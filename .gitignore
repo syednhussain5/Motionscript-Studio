@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Saved projects are created when the app runs
+projects/
+
+# JavaScript dependencies (run "npm install" in frontend to recreate)
+frontend/node_modules/

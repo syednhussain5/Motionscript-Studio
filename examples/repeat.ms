@@ -1,0 +1,9 @@
+# The loop body is stored once. The ball returns to its start explicitly.
+CREATE CIRCLE BALL AT (40, 125) RADIUS 18
+COLOR BALL TEAL
+REPEAT 3 TIMES
+  MOVE BALL TO (280, 125) IN 800 MS
+  MOVE BALL TO (40, 125) IN 800 MS
+END
+COLOR BALL ORANGE
+WAIT 1 SECOND
